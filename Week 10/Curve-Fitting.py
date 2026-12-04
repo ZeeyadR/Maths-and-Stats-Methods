@@ -16,7 +16,7 @@ a = fit[0][0]
 b = fit[0][1]
 c = fit[0][2]
 d = fit[0][3]
-print(f"{a}*x**3 + {b}*x**2 + {c}*x + {d}")
+print(f"The Curve found is: \n y = {a}*x**3 + {b}*x**2 + {c}*x + {d}")
 plt.title("Curve fitting with cubic function")
 plt.xlabel("x values")
 plt.ylabel(r"$Y=ax^3+bx^2+cx+d$")
